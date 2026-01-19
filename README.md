@@ -1,6 +1,6 @@
 # JS - Vite + React
 
-Application web de commande de pizzas construite avec React + Vite.
+Application web de commande de pizzas Kaamelott like construite avec React + Vite.
 
 ## Stack technique
 
